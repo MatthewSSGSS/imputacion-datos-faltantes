@@ -1,3 +1,6 @@
-jupyter-book
-matplotlib
+pandas>=2.0
 numpy
+matplotlib
+scipy
+scikit-learn>=1.4
+notebook
